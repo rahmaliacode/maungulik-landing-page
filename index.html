@@ -200,6 +200,7 @@ section{padding:var(--sec) 0}
 .filters{display:flex;flex-wrap:wrap;gap:.5rem}
 .filters button{font:700 .93rem "Overpass",sans-serif;color:var(--ink);background:none;border:2px solid #7d86a8;border-radius:999px;padding:.45rem 1rem;cursor:pointer;transition:border-color .2s,background-color .2s}
 .filters button:hover{border-color:var(--ink)}
+.galmore{display:none}
 .evmore{font:800 .98rem "Overpass",sans-serif;color:var(--ink);background:none;border:2px solid #7d86a8;border-radius:999px;padding:.6rem 1.4rem;cursor:pointer;margin-top:1.4rem}
 .evmore:hover{border-color:var(--ink)}
 .filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -345,6 +346,16 @@ main .next h2{font-size:1.5rem;color:var(--ink);max-width:7ch}
   .partner-grid li{width:4.6rem}
   .partner-grid img,.partner-tile{width:56px;height:56px;border-radius:13px}
   .partner-tile{font-size:1.05rem}
+
+  .hero-map{display:none}
+  .board ul{display:none}
+  .galeri-grid:not(.open) figure:nth-child(n+7){display:none}
+  .galmore{display:inline-block}
+  .partner-grid{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1*var(--pad));padding:0 var(--pad) .8rem;scrollbar-width:none}
+  .partner-grid::-webkit-scrollbar{display:none}
+  .partner-grid li{flex:0 0 auto;scroll-snap-align:start}
+  #ev:not(.open) li:nth-child(4),#ev:not(.open) li:nth-child(5){display:none}
+  .phase-h{margin-bottom:1rem}
   body{padding-bottom:4.6rem}
   .sticky-cta{display:flex}
 }
@@ -660,6 +671,7 @@ main :focus-visible{outline-color:var(--ungu)}
         <figcaption>Shrink Paper Workshop</figcaption>
       </figure>
     </div>
+    <button type="button" class="evmore galmore" id="galMore" aria-expanded="false">Lihat semua foto</button>
   </div></div>
 </section>
 
@@ -845,7 +857,9 @@ var MAUNGULIK = {
 
   var items=[].slice.call(document.querySelectorAll('#ev li')),count=document.getElementById('count');
   var evMore=document.getElementById('evMore');
+  var evList=document.getElementById('ev');
   if(evMore)evMore.addEventListener('click',function(){
+    if(evList)evList.classList.add('open');
     items.forEach(function(li){li.hidden=false});
     evMore.hidden=true;evMore.setAttribute('aria-expanded','true');
     count.textContent='Menampilkan '+items.length+' kegiatan, dari yang terbaru.';
@@ -855,11 +869,18 @@ var MAUNGULIK = {
     var f=b.getAttribute('data-f'),n=0;
     fb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
     if(evMore)evMore.hidden=true;
+    if(evList)evList.classList.add('open');
     items.forEach(function(li){var ok=!f||li.querySelector('.k').textContent===f;li.hidden=!ok;if(ok)n++});
     count.textContent='Menampilkan '+n+' kegiatan'+(f?' '+f:'')+', dari yang terbaru.';
   })});
 
 
+  var galMore=document.getElementById('galMore');
+  if(galMore)galMore.addEventListener('click',function(){
+    var g=document.querySelector('.galeri-grid');
+    if(g)g.classList.add('open');
+    galMore.hidden=true;galMore.setAttribute('aria-expanded','true');
+  });
   /* kegiatan berikutnya */
   var nx=MAUNGULIK.berikutnya,body=document.getElementById('nextBody'),cta=document.getElementById('nextCta');
   if(nx&&nx.judul&&nx.tanggal&&new Date(nx.tanggal+'T23:59:59')>=new Date()){
