@@ -356,6 +356,32 @@ main .next h2{font-size:1.5rem;color:var(--ink);max-width:7ch}
   .partner-grid li{flex:0 0 auto;scroll-snap-align:start}
   #ev:not(.open) li:nth-child(4),#ev:not(.open) li:nth-child(5){display:none}
   .phase-h{margin-bottom:1rem}
+
+  /* --- mobile friendly: konten full width, tipografi ramping --- */
+  :root{--indent:0px}
+  .rail-holder,.pos-holder{display:none}
+  .col{margin-left:0}
+  .hero h1{font-size:2rem}
+  .head h2,.join h2{font-size:1.7rem}
+  .head p{font-size:1rem;margin-top:.6rem}
+  .vals{padding-top:1.4rem}
+  .vals .lead h3{font-size:1.9rem}
+  .vals .lead p{font-size:1.12rem;max-width:none}
+  .vals h3{font-size:1.2rem}
+  .phase{margin-top:2rem}
+  .phase-h h3{font-size:1.35rem}
+  .phase-h p{font-size:.98rem}
+  .board h4{font-size:1.35rem}
+  .ev li{padding:.9rem 0}
+  .ev h3{font-size:1.05rem}
+  .ev p{font-size:.95rem}
+  .faq summary{font-size:1.05rem;padding:1rem 2.4rem 1rem 0}
+  .next{padding:1.2rem}
+  .fcols{grid-template-columns:1fr 1fr;gap:1.6rem 1.2rem}
+  .fbrand{grid-column:1 / -1}
+  .fbrand p{display:none}
+  footer nav{display:none}
+  .join{padding-bottom:2.4rem}
   body{padding-bottom:4.6rem}
   .sticky-cta{display:flex}
 }
