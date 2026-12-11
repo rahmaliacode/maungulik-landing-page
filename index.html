@@ -329,9 +329,28 @@ main .next h2{font-size:1.5rem;color:var(--ink);max-width:7ch}
   .join .col{margin-top:1.4rem}
   footer .wrap{justify-content:flex-start}
 }
+@media (max-width:860px){
+  /* --- mobile: halaman terasa pendek --- */
+  :root{--sec:clamp(2.4rem,9vw,3.2rem)}
+  .head{margin-bottom:1.6rem}
+  .prog{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;padding-bottom:.8rem;margin:0 calc(-1*var(--pad));padding-left:var(--pad);padding-right:var(--pad);scrollbar-width:none}
+  .prog::-webkit-scrollbar{display:none}
+  .prog .board{flex:0 0 84%;scroll-snap-align:start}
+  .prog.one .board{flex-basis:100%}
+  .kol{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;border-top:0;margin:0 calc(-1*var(--pad));padding:0 var(--pad) .8rem;scrollbar-width:none}
+  .kol::-webkit-scrollbar{display:none}
+  .kol article,.kol article:nth-child(even),.kol article:nth-child(3){flex:0 0 84%;scroll-snap-align:start;background:var(--papan);border:1px solid var(--rule);border-radius:16px;padding:1.4rem 1.3rem}
+  .kol .idea{margin:0}
+  .partner-grid{gap:1.1rem 1.2rem}
+  .partner-grid li{width:4.6rem}
+  .partner-grid img,.partner-tile{width:56px;height:56px;border-radius:13px}
+  .partner-tile{font-size:1.05rem}
+  body{padding-bottom:4.6rem}
+  .sticky-cta{display:flex}
+}
 @media (max-width:480px){
   .logo span{display:none}
-  .galeri-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(92px,30vw,130px);gap:.45rem}
+  .galeri-grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(78px,24vw,110px);gap:.45rem}
   .galeri-grid figcaption{left:.45rem;bottom:.45rem;font-size:.72rem}
 }
 
@@ -374,6 +393,10 @@ footer .fcols ul{display:flex;flex-direction:column;gap:.55rem;list-style:none;m
 .partner-grid li{display:flex;flex-direction:column;align-items:center;gap:.5rem;width:6.2rem;text-align:center}
 .partner-grid img{width:72px;height:72px;object-fit:cover;border-radius:16px;border:1px solid var(--rule);background:#fff}
 .partner-grid li>span{font-size:.85rem;font-weight:700;color:var(--ink-2);line-height:1.25}
+.sticky-cta{display:none;position:fixed;left:0;right:0;bottom:0;z-index:35;gap:.6rem;padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom,0px));background:#0a1140f2;border-top:1px solid var(--hair)}
+.sticky-cta a{flex:1;display:inline-flex;align-items:center;justify-content:center;padding:.8rem 1rem;border-radius:10px;font-weight:800;text-decoration:none;font-size:.98rem}
+.sticky-cta .utama{background:var(--kuning);color:var(--ink)}
+.sticky-cta .kedua{border:2px solid #ffffff66;color:#fff}
 .partner-tile{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:16px;background:var(--navy);color:var(--kuning);font-size:1.3rem;font-weight:900;letter-spacing:.04em}
 
 main .faq summary::before,main .faq summary::after{border-top-color:var(--ungu)}
@@ -778,6 +801,10 @@ main :focus-visible{outline-color:var(--ungu)}
     <a href="#atas">Kembali ke atas</a>
   </div>
 </div></footer>
+<div class="sticky-cta">
+  <a class="utama" href="https://wa.me/6283101192171?text=Halo%20Maungulik%2C%20aku%20mau%20gabung%20komunitasnya." target="_blank" rel="noopener">Gabung komunitas</a>
+  <a class="kedua" href="#program">Lihat program</a>
+</div>
 
 <script>
 /* ============================================================
