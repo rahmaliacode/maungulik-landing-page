@@ -412,6 +412,25 @@ main .next h2{font-size:1.5rem;color:var(--ink);max-width:7ch}
   .partner-grid img,.partner-tile{width:34px;height:34px;border-radius:9px}
   .partner-tile{font-size:.62rem}
   .partner-grid li>span{font-size:.65rem}
+
+  /* kartu HP: 2 berdampingan, judul + deskripsi tetap ada */
+  .prog{grid-template-columns:1fr 1fr;gap:.7rem}
+  .prog.one{grid-template-columns:1fr}
+  .board header{padding:.65rem .85rem;flex-direction:column;align-items:flex-start;gap:.35rem}
+  .board h4{font-size:1.08rem}
+  .board .mode{font-size:.68rem;padding:.12rem .5rem}
+  .board .in{padding:.8rem .85rem .9rem}
+  .board .sub{font-size:.85rem}
+  .board .in>p:not(.sub){display:block;font-size:.84rem;line-height:1.45}
+  .board .more{font-size:.85rem;padding-top:.6rem}
+  .kol{grid-template-columns:1fr 1fr;gap:.7rem}
+  .kol article,.kol article:nth-child(even),.kol article:nth-child(3){padding:.95rem .9rem}
+  .kol h3{font-size:1.02rem}
+  .kol p{font-size:.84rem;line-height:1.5}
+  #artikel .kol article:nth-child(3){display:block}
+  /* logo partner: tepat 4 per baris */
+  .partner-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem .5rem}
+  .partner-grid li{width:auto}
   body{padding-bottom:4.6rem}
   .sticky-cta{display:flex}
 }
