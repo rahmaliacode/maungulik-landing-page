@@ -334,13 +334,16 @@ main .next h2{font-size:1.5rem;color:var(--ink);max-width:7ch}
   /* --- mobile: halaman terasa pendek --- */
   :root{--sec:clamp(2.4rem,9vw,3.2rem)}
   .head{margin-bottom:1.6rem}
-  .prog{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;padding-bottom:.8rem;margin:0 calc(-1*var(--pad));padding-left:var(--pad);padding-right:var(--pad);scrollbar-width:none}
-  .prog::-webkit-scrollbar{display:none}
-  .prog .board{flex:0 0 84%;scroll-snap-align:start}
-  .prog.one .board{flex-basis:100%}
-  .kol{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;border-top:0;margin:0 calc(-1*var(--pad));padding:0 var(--pad) .8rem;scrollbar-width:none}
-  .kol::-webkit-scrollbar{display:none}
-  .kol article,.kol article:nth-child(even),.kol article:nth-child(3){flex:0 0 84%;scroll-snap-align:start;background:var(--papan);border:1px solid var(--rule);border-radius:16px;padding:1.4rem 1.3rem}
+  .prog{display:grid;grid-template-columns:minmax(0,1fr);gap:.9rem}
+  .board header{padding:.75rem 1.1rem}
+  .board .in{padding:.95rem 1.1rem 1.1rem}
+  .board .sub{font-size:.98rem}
+  .board .in>p:not(.sub){font-size:.95rem;margin-top:.35rem}
+  .board .more{padding-top:.8rem}
+  .kol{display:grid;grid-template-columns:minmax(0,1fr);gap:.9rem;border-top:0}
+  .kol article,.kol article:nth-child(even),.kol article:nth-child(3){background:var(--papan);border:1px solid var(--rule);border-radius:16px;padding:1.15rem 1.2rem}
+  .kol h3{font-size:1.25rem}
+  .kol p{font-size:.96rem}
   .kol .idea{margin:0}
   .partner-grid{gap:1.1rem 1.2rem}
   .partner-grid li{width:4.6rem}
@@ -351,9 +354,7 @@ main .next h2{font-size:1.5rem;color:var(--ink);max-width:7ch}
   .board ul{display:none}
   .galeri-grid:not(.open) figure:nth-child(n+7){display:none}
   .galmore{display:inline-block}
-  .partner-grid{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1*var(--pad));padding:0 var(--pad) .8rem;scrollbar-width:none}
-  .partner-grid::-webkit-scrollbar{display:none}
-  .partner-grid li{flex:0 0 auto;scroll-snap-align:start}
+  .partner-grid{flex-wrap:wrap}
   #ev:not(.open) li:nth-child(4),#ev:not(.open) li:nth-child(5){display:none}
   .phase-h{margin-bottom:1rem}
 
