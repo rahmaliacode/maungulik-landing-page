@@ -308,6 +308,14 @@ footer .fcols ul{display:flex;flex-direction:column;gap:.55rem;list-style:none;m
 .sticky-cta .utama{background:var(--kuning);color:var(--ink)}
 .sticky-cta .kedua{border:2px solid #ffffff66;color:#fff}
 .partner-tile{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:16px;background:var(--navy);color:var(--kuning);font-size:1.3rem;font-weight:900;letter-spacing:.04em}
+
+.profil{background:var(--papan);border:1px solid var(--rule);border-radius:16px;padding:1.4rem 1.5rem;margin-bottom:2rem}
+.profil h3{margin:0 0 1rem;font-size:1.15rem}
+.profil dl{margin:0;display:grid;gap:.8rem}
+.profil dl div{display:grid;grid-template-columns:11rem 1fr;gap:1rem}
+.profil dt{font-weight:800;color:var(--ungu)}
+.profil dd{margin:0}
+@media (max-width:860px){.profil{padding:1.1rem 1.15rem}.profil dl div{grid-template-columns:1fr;gap:.1rem}.profil dt{font-size:.85rem;text-transform:uppercase;letter-spacing:.05em}.profil dd{font-size:.93rem}}
 @media (max-width:1040px){
   .top nav{flex-wrap:wrap;gap:0 .75rem}
   .top .plate{order:2}.top .plate .w{display:none}.top .plate .n{display:inline}
@@ -570,7 +578,7 @@ main :focus-visible{outline-color:var(--ungu)}
     <h1>Semua bisa belajar, <span>semua bisa berkembang.</span></h1>
     <div class="lede">
       <div>
-        <p>Maungulik.id adalah komunitas belajar dari Bandung untuk orang-orang yang seneng ngulik. Fokus kami saat ini: karir digital.</p>
+        <p><strong>Maungulik adalah komunitas belajar di Bandung</strong> yang membantu perempuan pemula belajar ngoding dari nol sampai berani tampil — lewat kelas, sharing session, dan meetup bareng praktisi.</p>
         <div class="btns">
           <a class="plate" id="cta" href="https://www.instagram.com/maungulik.id" target="_blank" rel="noopener">Ikuti @maungulik.id <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a>
           <a class="plate ghost" href="#program">Lihat program</a>
@@ -629,7 +637,17 @@ main :focus-visible{outline-color:var(--ungu)}
 <section id="tentang" class="deep">
   <div class="wrap"><div class="col">
     <div class="head"><h2>Belajar lebih seru kalau ramai-ramai</h2><p>Maungulik adalah komunitas belajar dari Bandung. Fokus kami saat ini: membantu perempuan pemula mulai ngoding dan masuk karir digital — belajar bareng orang-orang yang sama-sama penasaran, tanpa takut salah.</p></div>
-    <div class="vals">
+
+    <div class="profil" aria-label="Profil singkat Maungulik">
+      <h3>Profil singkat</h3>
+      <dl>
+        <div><dt>Siapa kami</dt><dd>Komunitas belajar non-profit dari Bandung, terbuka untuk kolaborasi</dd></div>
+        <div><dt>Fokus saat ini</dt><dd>Kelas ngoding untuk perempuan pemula, nantinya terbuka untuk umum</dd></div>
+        <div><dt>Berkegiatan sejak</dt><dd>2024 — 11 kegiatan terlaksana, online dan tatap muka di Bandung</dd></div>
+        <div><dt>Program unggulan</dt><dd>MauNgoding (kelas ngoding pemula) dan Ngulik Porto (kelas portofolio karir digital)</dd></div>
+        <div><dt>Cara ikut</dt><dd>Pantau jadwal di halaman ini dan Instagram @maungulik.id, atau tanya admin lewat WhatsApp</dd></div>
+      </dl>
+    </div>    <div class="vals">
       <div class="lead"><h3>Tempat ngulik asik</h3><p>Suasana santai: bongkar, coba, tanya, lalu paham bersama.</p></div>
       <div><h3>Belajar sambil bikin</h3><p>Tidak berhenti di teori: kamu langsung praktik dan mengerjakan project, lalu pulang membawa pengalaman nyata dan portofolio.</p></div>
       <div><h3>Ngobrol langsung dengan praktisi</h3><p>Pembicaranya orang yang bekerja di bidangnya. Kamu bisa tanya apa saja, online maupun tatap muka di Bandung.</p></div>
