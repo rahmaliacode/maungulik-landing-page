@@ -200,6 +200,8 @@ section{padding:var(--sec) 0}
 .filters{display:flex;flex-wrap:wrap;gap:.5rem}
 .filters button{font:700 .93rem "Overpass",sans-serif;color:var(--ink);background:none;border:2px solid #7d86a8;border-radius:999px;padding:.45rem 1rem;cursor:pointer;transition:border-color .2s,background-color .2s}
 .filters button:hover{border-color:var(--ink)}
+.evmore{font:800 .98rem "Overpass",sans-serif;color:var(--ink);background:none;border:2px solid #7d86a8;border-radius:999px;padding:.6rem 1.4rem;cursor:pointer;margin-top:1.4rem}
+.evmore:hover{border-color:var(--ink)}
 .filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
 .count{color:var(--ink-2);font-size:.93rem;margin:1.1rem 0 .7rem}
 .ev{border-top:2px solid var(--ink)}
@@ -449,37 +451,20 @@ main :focus-visible{outline-color:var(--ungu)}
   </div></div>
 </section>
 
-<section id="tentang">
+<section id="tentang" class="deep">
   <div class="wrap"><div class="col">
-    <div class="head"><h2>Belajar lebih seru kalau ramai-ramai</h2><p>Di Maungulik kamu belajar bareng orang-orang yang sama-sama penasaran, tanpa takut salah.</p></div>
+    <div class="head"><h2>Belajar lebih seru kalau ramai-ramai</h2><p>Maungulik adalah komunitas belajar dari Bandung. Fokus kami saat ini: membantu perempuan pemula mulai ngoding dan masuk karir digital — belajar bareng orang-orang yang sama-sama penasaran, tanpa takut salah.</p></div>
     <div class="vals">
       <div class="lead"><h3>Tempat ngulik asik</h3><p>Suasana santai: bongkar, coba, tanya, lalu paham bersama.</p></div>
-      <div><h3>Semua bisa belajar</h3><p>Pemula atau sudah berpengalaman, semua punya tempat untuk mulai dan berkembang.</p></div>
-      <div><h3>Terbuka untuk kolaborasi</h3><p>Kami mengajak pembicara, komunitas, dan brand untuk membuat kegiatan bareng.</p></div>
+      <div><h3>Belajar sambil bikin</h3><p>Tidak berhenti di teori: kamu langsung praktik dan mengerjakan project, lalu pulang membawa pengalaman nyata dan portofolio.</p></div>
+      <div><h3>Ngobrol langsung dengan praktisi</h3><p>Pembicaranya orang yang bekerja di bidangnya. Kamu bisa tanya apa saja, online maupun tatap muka di Bandung.</p></div>
     </div>
-    <div class="chips" aria-label="Topik karir digital">
-      <span>Teknologi</span><span>Koding</span><span>Karir digital</span>
-      <span>Portofolio dan project</span><span>Pengembangan diri</span><span>Jejaring</span>
-    </div>
-  </div></div>
-</section>
-
-<section id="beda" class="deep">
-  <div class="wrap"><div class="col why">
-    <h2>Apa yang bikin Maungulik beda</h2>
-    <ul>
-      <li><h3>Belajar sambil bikin</h3><p>Lewat Ngulik Porto, kamu tidak berhenti di teori. Setelah belajar materi, kamu langsung mengerjakan simulasi project dan pulang membawa pengalaman nyata.</p></li>
-      <li><h3>Ngobrol langsung dengan praktisi</h3><p>Pembicaranya orang yang bekerja di bidangnya, seperti HR, CTO, dan SEO strategist. Kamu bisa tanya apa saja, bukan cuma mendengarkan.</p></li>
-      <li><h3>Online dan tatap muka</h3><p>M-Talk bisa diikuti dari mana saja, sedangkan MauMeetUp mempertemukan kamu langsung dengan anggota lain di Bandung.</p></li>
-      <li><h3>Berkembang tidak melulu soal koding</h3><p>Selain kelas teknologi, kami juga mengadakan workshop kreatif dan kegiatan untuk saling dukung, karena berkembang bukan cuma soal kemampuan teknis.</p></li>
-      <li><h3>Dibangun bareng banyak pihak</h3><p>Kami berkolaborasi dengan komunitas dan kampus, dan terbuka untuk kamu yang ingin membuat kegiatan bersama.</p></li>
-    </ul>
   </div></div>
 </section>
 
 <section id="program">
   <div class="wrap"><div class="col">
-    <div class="head"><h2>Satu jalur: kenalan, ngulik, lalu tampil</h2><p>Semua program terbagi ke dalam tiga tahap ini. Tidak harus urut: mulai saja dari tahap yang paling cocok dengan posisimu sekarang.</p></div>
+    <div class="head"><h2>Satu jalur: kenalan, ngulik, lalu tampil</h2><p>Tiga tahap, tidak harus urut: mulai dari yang paling cocok dengan posisimu sekarang.</p></div>
 
     <div class="phase l1">
       <div class="phase-h"><h3>Kenalan</h3><p>Dengar cerita langsung dari praktisi dan cari tahu bidang yang bikin kamu penasaran.</p></div>
@@ -562,20 +547,21 @@ main :focus-visible{outline-color:var(--ungu)}
         <button type="button" data-f="Kelas" aria-pressed="false">Kelas</button>
         <button type="button" data-f="Workshop" aria-pressed="false">Workshop</button>
       </div>
-      <p class="count" id="count" aria-live="polite">Menampilkan 11 kegiatan, dari yang terbaru.</p>
+      <p class="count" id="count" aria-live="polite">Menampilkan 5 dari 11 kegiatan terbaru.</p>
       <ol class="ev" id="ev">
         <li data-ig=""><time>20 Juni 2026</time><div><h3>Shrink Paper Workshop<em class="komunitas">Kegiatan komunitas</em></h3><p>Bersama Yaya and Friends: membuat keychain dan pop socket sendiri di NutriHub Bandung.</p></div><span class="k">Workshop</span></li>
         <li data-ig=""><time>21 April 2026</time><div><h3>She Talks, She Grows</h3><p>MauMeetUp Special Kartini Day untuk 15 perempuan, di Bahagia Kopi Halimun.</p></div><span class="k l1">MauMeetUp</span></li>
         <li data-ig=""><time>14 Maret 2026</time><div><h3>Cerita Membangun Personal Branding Lewat Konsistensi di Dunia SEO</h3><p>MauSharing Special Ramadhan bersama Muhammad Harist Abduh Nazili (SEO Strategist).</p></div><span class="k">MauSharing</span></li>
         <li data-ig=""><time>11 Januari 2026</time><div><h3>MauMeetUp Vol 1: Realita Karir Digital</h3><p>Sharing session bersama speaker, foto bersama, dan ngobrol santai tentang dunia kerja digital.</p></div><span class="k l1">MauMeetUp</span></li>
         <li data-ig=""><time>22 Agustus – 8 September 2025</time><div><h3>Ngulik Porto: Project Bareng Maungulik</h3><p>Kelas belajar dan simulasi project dengan 7 pilihan kelas: Web Development (Laravel dan Next.js), DevOps, QA Manual, Technical Writing, Project Management, dan Social Media Management.</p></div><span class="k l2">Kelas</span></li>
-        <li data-ig=""><time>30 Agustus 2025</time><div><h3>M-Talk Vol V: Kenapa Portfolio Kamu Belum Dilirik?</h3><p>Ngobrol langsung bareng HR dan CTO, Filda Fajriati dan Nikko Eka Saputra, bersama AIF UIN Bandung.</p></div><span class="k l1">M-Talk</span></li>
-        <li data-ig=""><time>16 Maret 2025</time><div><h3>M-Talk Vol IV: Strategi Efektif Mempercepat Proses Desain UI/UX</h3><p>Bareng Ayat (UI/UX Designer), dimoderatori Mila Maulida.</p></div><span class="k l1">M-Talk</span></li>
-        <li data-ig=""><time>2 Maret 2025</time><div><h3>M-Talk Vol III: AI, Kawan atau Lawan?</h3><p>Persiapan menghadapi industri 5.0 bareng Yudha Pangesti D. Syailendra (AI Driven Designer &amp; Founder Aigensee).</p></div><span class="k l1">M-Talk</span></li>
-        <li data-ig=""><time>9 Februari 2025</time><div><h3>M-Talk Vol II: Exploring All About Content</h3><p>Bareng Wulan Annisya (Content Strategist, OCademy) dan Fitri Hajar Purnama (SPV Marketing Communication, Paddy).</p></div><span class="k l1">M-Talk</span></li>
-        <li data-ig=""><time>19 Januari 2025</time><div><h3>M-Talk Vol 1: Jumpstart Your Career in Frontend Web Development</h3><p>Bareng Bambang Hermawan (Frontend Web Developer) dan Taupik Pirdian (Backend Developer, bahas PHP is dead? FrankenPHP).</p></div><span class="k l1">M-Talk</span></li>
-        <li data-ig=""><time>20 Oktober 2024</time><div><h3>MauNgoding Beginner Batch 1</h3><p>Angkatan pertama kelas koding dasar Maungulik.</p></div><span class="k l2">Kelas</span></li>
+        <li hidden data-ig=""><time>30 Agustus 2025</time><div><h3>M-Talk Vol V: Kenapa Portfolio Kamu Belum Dilirik?</h3><p>Ngobrol langsung bareng HR dan CTO, Filda Fajriati dan Nikko Eka Saputra, bersama AIF UIN Bandung.</p></div><span class="k l1">M-Talk</span></li>
+        <li hidden data-ig=""><time>16 Maret 2025</time><div><h3>M-Talk Vol IV: Strategi Efektif Mempercepat Proses Desain UI/UX</h3><p>Bareng Ayat (UI/UX Designer), dimoderatori Mila Maulida.</p></div><span class="k l1">M-Talk</span></li>
+        <li hidden data-ig=""><time>2 Maret 2025</time><div><h3>M-Talk Vol III: AI, Kawan atau Lawan?</h3><p>Persiapan menghadapi industri 5.0 bareng Yudha Pangesti D. Syailendra (AI Driven Designer &amp; Founder Aigensee).</p></div><span class="k l1">M-Talk</span></li>
+        <li hidden data-ig=""><time>9 Februari 2025</time><div><h3>M-Talk Vol II: Exploring All About Content</h3><p>Bareng Wulan Annisya (Content Strategist, OCademy) dan Fitri Hajar Purnama (SPV Marketing Communication, Paddy).</p></div><span class="k l1">M-Talk</span></li>
+        <li hidden data-ig=""><time>19 Januari 2025</time><div><h3>M-Talk Vol 1: Jumpstart Your Career in Frontend Web Development</h3><p>Bareng Bambang Hermawan (Frontend Web Developer) dan Taupik Pirdian (Backend Developer, bahas PHP is dead? FrankenPHP).</p></div><span class="k l1">M-Talk</span></li>
+        <li hidden data-ig=""><time>20 Oktober 2024</time><div><h3>MauNgoding Beginner Batch 1</h3><p>Angkatan pertama kelas koding dasar Maungulik.</p></div><span class="k l2">Kelas</span></li>
       </ol>
+      <button type="button" class="evmore" id="evMore" aria-expanded="false">Lihat semua 11 kegiatan</button>
     </div>
   </div></div>
 </section>
@@ -691,29 +677,8 @@ main :focus-visible{outline-color:var(--ungu)}
 
 <section id="kolaborasi">
   <div class="wrap"><div class="col">
-    <div class="head"><h2>Mau bikin kegiatan bareng?</h2><p>Maungulik terbuka untuk kolaborasi. Pilih yang paling cocok, lalu ceritakan idemu lewat WhatsApp.</p></div>
-    <div class="kol">
-      <article>
-        <h3>Jadi pembicara</h3>
-        <p>Kamu praktisi dan punya cerita atau ilmu yang ingin dibagikan? Isi sesi M-Talk atau MauMeetUp.</p>
-        <a class="more" href="https://wa.me/62895343980307?text=Halo%20Maungulik%2C%20aku%20tertarik%20jadi%20pembicara.%20Topik%20yang%20ingin%20kubawakan%3A%20" target="_blank" rel="noopener">Ajukan diri jadi pembicara <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a>
-      </article>
-      <article>
-        <h3>Komunitas dan kampus</h3>
-        <p>Buat acara gabungan seperti yang pernah kami lakukan bersama AIF UIN Bandung dan Yaya and Friends, atau undang kami untuk roadshow cerita karir digital ke kampus atau sekolahmu.</p>
-        <a class="more" href="https://wa.me/62895343980307?text=Halo%20Maungulik%2C%20kami%20dari%20komunitas/kampus%20dan%20ingin%20mengajak%20kolaborasi%20acara." target="_blank" rel="noopener">Ajak kolaborasi acara <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a>
-      </article>
-      <article>
-        <h3>Brand dan perusahaan</h3>
-        <p>Dukung kegiatan belajar, sediakan tempat, atau kenalkan produkmu ke anggota yang sedang membangun karir digital.</p>
-        <a class="more" href="https://wa.me/62895343980307?text=Halo%20Maungulik%2C%20kami%20ingin%20membahas%20kerja%20sama%20dengan%20brand%20kami." target="_blank" rel="noopener">Bahas kerja sama <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a>
-      </article>
-      <article class="idea">
-        <h3>Punya ide program lain?</h3>
-        <p>Ceritakan apa yang ingin kamu pelajari. Program berikutnya bisa datang dari usulanmu.</p>
-        <a class="more" href="https://wa.me/62895343980307?text=Halo%20Maungulik%2C%20aku%20punya%20usul%20program%3A%20" target="_blank" rel="noopener">Usulkan ide <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a>
-      </article>
-    </div>
+    <div class="head"><h2>Mau bikin kegiatan bareng?</h2><p>Maungulik terbuka untuk kolaborasi: jadi pembicara di M-Talk atau MauMeetUp, acara gabungan komunitas dan kampus, dukungan brand, atau usulan program baru. Ceritakan idemu lewat WhatsApp.</p></div>
+    <p><a class="more" href="https://wa.me/62895343980307?text=Halo%20Maungulik%2C%20kami%20ingin%20mengajak%20kolaborasi." target="_blank" rel="noopener">Ajak kolaborasi <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a></p>
     <p class="partners"><span>Didukung dan berkolaborasi dengan</span> Jabarano Coffee · Klosing · Fondi · Moonchild &amp; Co · Find Ur Spark · Kandela Learning · AIF UIN Bandung · Yaya and Friends</p>
   </div></div>
 </section>
@@ -788,10 +753,17 @@ var MAUNGULIK = {
   nav.querySelectorAll('#navList a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');setLbl()})});
 
   var items=[].slice.call(document.querySelectorAll('#ev li')),count=document.getElementById('count');
+  var evMore=document.getElementById('evMore');
+  if(evMore)evMore.addEventListener('click',function(){
+    items.forEach(function(li){li.hidden=false});
+    evMore.hidden=true;evMore.setAttribute('aria-expanded','true');
+    count.textContent='Menampilkan '+items.length+' kegiatan, dari yang terbaru.';
+  });
   var fb=[].slice.call(document.querySelectorAll('#filters button'));
   fb.forEach(function(b){b.addEventListener('click',function(){
     var f=b.getAttribute('data-f'),n=0;
     fb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+    if(evMore)evMore.hidden=true;
     items.forEach(function(li){var ok=!f||li.querySelector('.k').textContent===f;li.hidden=!ok;if(ok)n++});
     count.textContent='Menampilkan '+n+' kegiatan'+(f?' '+f:'')+', dari yang terbaru.';
   })});
