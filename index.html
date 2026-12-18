@@ -468,6 +468,7 @@ footer .fcols ul{display:flex;flex-direction:column;gap:.55rem;list-style:none;m
   #testimoni .kol article:nth-child(2),#testimoni .kol article:nth-child(3){display:none}
   #testimoni .kol.maungoding article:nth-child(2){display:block}
   #testimoni .kol.maungoding article:nth-child(n+3){display:none}
+  #testimoni .kol.maungoding.open article:nth-child(n+3){display:block}
 
   /* Ngulik Notes HP: 1 artikel + read more */
   #artikel .kol article:nth-child(2),#artikel .kol article:nth-child(3){display:none}
@@ -867,6 +868,7 @@ main :focus-visible{outline-color:var(--ungu)}
         <p><strong>Ditha</strong> · MauNgoding Batch 1</p>
       </article>
     </div>
+    <button type="button" class="evmore galmore" id="testiMore" aria-expanded="false">Baca testimoni lainnya</button>
   </div></div>
 </section>
 
@@ -1047,6 +1049,12 @@ var MAUNGULIK = {
   })});
 
 
+  var testiMore=document.getElementById('testiMore');
+  if(testiMore)testiMore.addEventListener('click',function(){
+    var g=document.querySelector('#testimoni .kol.maungoding');
+    if(g)g.classList.add('open');
+    testiMore.hidden=true;testiMore.setAttribute('aria-expanded','true');
+  });
   var galMore=document.getElementById('galMore');
   if(galMore)galMore.addEventListener('click',function(){
     var g=document.querySelector('.galeri-grid');
