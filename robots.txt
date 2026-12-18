@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maungulik.id/sitemap.xml

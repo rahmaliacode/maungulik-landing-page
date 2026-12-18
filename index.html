@@ -438,7 +438,7 @@ footer .fcols ul{display:flex;flex-direction:column;gap:.55rem;list-style:none;m
 
   /* artikel HP: 2 kartu dengan isi */
   #artikel .kol article p{display:block}
-  #artikel .kol article:nth-child(3){display:none}
+  #artikel .kol article:nth-child(n+3){display:none}
   .partner-grid{gap:.7rem .5rem}
   .partner-grid li{width:3.2rem}
   .partner-grid img,.partner-tile{width:34px;height:34px;border-radius:9px}
@@ -471,7 +471,7 @@ footer .fcols ul{display:flex;flex-direction:column;gap:.55rem;list-style:none;m
   #testimoni .kol.maungoding.open article:nth-child(n+3){display:block}
 
   /* Ngulik Notes HP: 1 artikel + read more */
-  #artikel .kol article:nth-child(2),#artikel .kol article:nth-child(3){display:none}
+  #artikel .kol article:nth-child(n+2){display:none}
 
   /* font HP lebih kecil */
   body{font-size:.95rem}
@@ -554,6 +554,7 @@ main .faq p a{color:var(--ink)}
 main :focus-visible{outline-color:var(--ungu)}
 .rail::before{content:"";position:absolute;top:0;bottom:0;left:-10px;right:-10px;background:var(--navy)}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Maungulik.id","url":"https://maungulik.id/","description":"Komunitas belajar di Bandung untuk ngoding, portofolio, dan karir digital.","areaServed":"Bandung","sameAs":["https://www.instagram.com/maungulik.id"]}</script>
 </head>
 <body id="atas">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ar" viewBox="0 0 20 20"><path d="M3.5 10h12M10.5 4.5 16 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
@@ -876,6 +877,16 @@ main :focus-visible{outline-color:var(--ungu)}
   <div class="wrap"><div class="col">
     <div class="head"><h2 id="artikelH">Ngulik Notes</h2><p>Catatan belajar karir digital dari Maungulik, diadaptasi dari konten Instagram kami — biar nggak tenggelam di feed.</p></div>
     <div class="kol">
+      <article>
+        <h3>Komunitas belajar di Bandung untuk pemula digital</h3>
+        <p>Baru mau masuk dunia digital? Kenalan dengan program Maungulik: MauNgoding, Ngulik Porto, M-Talk, dan MauMeetUp.</p>
+        <a class="more" href="/artikel/komunitas-belajar-bandung.html">Baca artikel <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a>
+      </article>
+      <article>
+        <h3>Kolaborasi &amp; sponsor komunitas di Bandung</h3>
+        <p>Brand, kafe, dan perusahaan bisa jadi venue partner, sponsor, atau bikin workshop bareng Maungulik.</p>
+        <a class="more" href="/artikel/kolaborasi-sponsor-komunitas-bandung.html">Baca artikel <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a>
+      </article>
       <article>
         <h3>Portofolio adalah tiket kariermu</h3>
         <p>HRD nggak cuma lihat CV. Ini kenapa portofolio jadi bukti skill yang bikin kamu dilirik, dan cara mulai membangunnya.</p>
