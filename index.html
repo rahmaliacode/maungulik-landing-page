@@ -101,6 +101,26 @@ a:hover .ar{transform:translateX(4px)}
 
 /* --- peta trayek: tiga garis livery --- */
 .hero-map{overflow-x:clip}
+
+/* hero terasa hidup: cahaya lembut, titik-titik, petunjuk scroll */
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10%;background:radial-gradient(38rem 26rem at 85% 15%,#f5b92133,transparent 60%),radial-gradient(34rem 24rem at 8% 90%,#7c5cff38,transparent 60%),radial-gradient(26rem 18rem at 55% 110%,#2dd4bf2b,transparent 60%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff2e 1.5px,transparent 1.6px);background-size:34px 34px;mask-image:radial-gradient(60rem 34rem at 80% 20%,#000 0%,transparent 65%);-webkit-mask-image:radial-gradient(60rem 34rem at 80% 20%,#000 0%,transparent 65%);pointer-events:none}
+.hero>.wrap{position:relative;z-index:1}
+.program-chips a{transition:transform .25s var(--ease),border-color .25s,background .25s}
+.program-chips a:hover{transform:translateY(-3px);background:#ffffff22}
+.facts{box-shadow:0 24px 48px -24px #00000080;backdrop-filter:blur(4px)}
+.scroll-cue{display:flex;align-items:center;gap:.6rem;margin-top:2.75rem;color:var(--on-navy-2);font-size:.9rem;font-weight:700;letter-spacing:.04em}
+.scroll-cue i{display:block;width:1.4rem;height:2.2rem;border:2px solid #ffffff55;border-radius:999px;position:relative}
+.scroll-cue i::after{content:"";position:absolute;left:50%;top:.35rem;width:.35rem;height:.35rem;margin-left:-.175rem;border-radius:50%;background:var(--kuning)}
+@media (prefers-reduced-motion:no-preference){
+  .hero::before{animation:heroGlow 14s ease-in-out infinite alternate}
+  @keyframes heroGlow{from{transform:translate3d(-1.5%,-1%,0) scale(1)}to{transform:translate3d(1.5%,2%,0) scale(1.06)}}
+  .scroll-cue i::after{animation:cueDot 1.8s ease-in-out infinite}
+  @keyframes cueDot{0%{transform:translateY(0);opacity:1}70%{transform:translateY(.9rem);opacity:0}100%{transform:translateY(0);opacity:0}}
+}
+@media (max-width:860px){.scroll-cue{display:none}}
+
 /* program chips: pengganti peta jalur di hero, lebih ringkas */
 .program-chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;margin:2.5rem 0 0;padding:0}
 .program-chips a{display:block;text-decoration:none;background:#ffffff14;border:1px solid #ffffff33;border-radius:999px;padding:.45rem 1rem}
@@ -620,6 +640,7 @@ main :focus-visible{outline-color:var(--ungu)}
       <li><a href="#maungoding"><b>MauNgoding</b></a></li>
       <li><a href="#maukerja"><b>MauKerja</b></a></li>
     </ul>
+    <p class="scroll-cue" aria-hidden="true"><i></i> Scroll buat kenalan lebih jauh</p>
   </div></div>
 </header>
 
