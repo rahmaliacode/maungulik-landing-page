@@ -81,13 +81,13 @@ a:hover .ar{transform:translateX(4px)}
 .btns{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
 
 /* --- layar pertama --- */
-.hero{padding:clamp(2.5rem,6vw,4.5rem) 0 0}
+.hero{padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2.5rem,5vw,3.5rem)}
 .hero h1{font-size:clamp(2.1rem,5.2vw,4rem);font-weight:900;letter-spacing:-.035em;line-height:1;max-width:22ch}
 .hero h1 span{display:block;color:var(--kuning)}
-.lede{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2rem 3rem;align-items:end;margin-top:clamp(1.75rem,3.5vw,2.75rem)}
+.lede{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:2rem 4rem;align-items:start;margin-top:clamp(1.75rem,3.5vw,2.75rem)}
 .lede p{font-size:1.1rem;line-height:1.55;max-width:42rem;color:var(--on-navy-2)}
 .lede .btns{margin-top:2.25rem}
-.facts{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;margin-top:1.75rem;color:var(--on-navy-2);font-size:.92rem}
+.facts{display:grid;gap:.55rem;margin:0;padding:1.25rem 1.4rem;background:#ffffff0d;border:1px solid #ffffff26;border-radius:16px;list-style:none;color:var(--on-navy-2);font-size:.92rem}
 .facts b{color:#fff;font-weight:800}
 .sticker{display:flex;align-items:center;gap:1rem;transform:rotate(-4deg);transform-origin:center;margin-right:1rem}
 .sticker img{width:120px;height:120px;border-radius:50%;display:block;box-shadow:0 14px 28px -10px #000000b3}
@@ -96,7 +96,7 @@ a:hover .ar{transform:translateX(4px)}
 /* --- peta trayek: tiga garis livery --- */
 .hero-map{overflow-x:clip}
 /* program chips: pengganti peta jalur di hero, lebih ringkas */
-.program-chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;margin:1.5rem 0 0;padding:0 0 clamp(2rem,4vw,2.75rem)}
+.program-chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;margin:2.5rem 0 0;padding:0}
 .program-chips a{display:block;text-decoration:none;background:#ffffff14;border:1px solid #ffffff33;border-radius:999px;padding:.45rem 1rem}
 .program-chips a:hover{border-color:var(--kuning)}
 .program-chips b{display:block;color:#fff;font-size:.98rem;line-height:1.15}
@@ -598,20 +598,15 @@ main :focus-visible{outline-color:var(--ungu)}
           <a class="plate" id="cta" href="https://www.instagram.com/maungulik.id" target="_blank" rel="noopener">Ikuti @maungulik.id <svg class="ar" aria-hidden="true"><use href="#ar"/></svg></a>
           <a class="plate ghost" href="#program">Lihat program</a>
         </div>
-        <ul class="facts">
-          <li><b>11</b> kegiatan terlaksana</li>
-          <li><b>5</b> edisi M-Talk</li>
-          <li><b>7</b> pilihan kelas di Ngulik Porto</li>
-          <li>berkegiatan sejak <b>2024</b></li>
-          <li>🏆 <b>Best Content Collaboration</b> — NutriHub Bandung 2026</li>
-        </ul>
       </div>
+      <ul class="facts" aria-label="Sekilas Maungulik">
+        <li><b>11</b> kegiatan terlaksana</li>
+        <li><b>5</b> edisi M-Talk</li>
+        <li><b>7</b> pilihan kelas di Ngulik Porto</li>
+        <li>berkegiatan sejak <b>2024</b></li>
+        <li>🏆 <b>Best Content Collaboration</b> — NutriHub Bandung 2026</li>
+      </ul>
     </div>
-  </div></div>
-</header>
-
-<div class="hero-map" id="peta">
-  <div class="wrap"><div class="col">
     <ul class="program-chips" aria-label="Sekilas program Maungulik">
       <li><a href="#m-talk"><b>M-Talk</b></a></li>
       <li><a href="#maumeetup"><b>MauMeetUp</b></a></li>
@@ -620,7 +615,7 @@ main :focus-visible{outline-color:var(--ungu)}
       <li><a href="#maukerja"><b>MauKerja</b></a></li>
     </ul>
   </div></div>
-</div>
+</header>
 
 <div class="rest">
 <div class="rail-holder" aria-hidden="true"><div class="wrap"><div class="rail"><i></i><i></i><i></i></div></div></div>
