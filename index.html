@@ -95,6 +95,13 @@ a:hover .ar{transform:translateX(4px)}
 
 /* --- peta trayek: tiga garis livery --- */
 .hero-map{overflow-x:clip}
+/* program chips: pengganti peta jalur di hero, lebih ringkas */
+.program-chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;margin:0;padding:0 0 clamp(2rem,4vw,3rem)}
+.program-chips a{display:block;text-decoration:none;background:#ffffff14;border:1px solid #ffffff33;border-radius:12px;padding:.7rem 1rem}
+.program-chips a:hover{border-color:var(--kuning)}
+.program-chips b{display:block;color:#fff;font-size:1.05rem;line-height:1.15}
+.program-chips span{display:block;color:var(--on-navy-2);font-size:.85rem;margin-top:.15rem}
+
 .map{position:relative;padding-top:.5rem}
 .bend{position:absolute;left:0;right:0;top:.5rem;bottom:0;pointer-events:none}
 ".bend i{position:absolute;right:0;bottom:0;border-top:var(--lw) solid;border-left:var(--lw) solid}
@@ -608,24 +615,16 @@ main :focus-visible{outline-color:var(--ungu)}
 </header>
 
 <div class="hero-map" id="peta">
-  <div class="wrap">
+  <div class="wrap"><div class="col">
     <p class="jurusan"><span>Kenalan</span><span>Ngulik</span><span>Tampil</span><small>online dan tatap muka di Bandung</small></p>
-    <div class="map">
-    <div class="bend" aria-hidden="true"><i></i><i></i><i></i></div>
-    <ol class="stops" aria-label="Sekilas program Maungulik, menurut tahap">
-      <li class="l1"><a href="#m-talk"><b>M-Talk</b><span><strong>Online.</strong> Belajar langsung dari praktisi</span></a></li>
-      <li class="l1"><a href="#maumeetup"><b>MauMeetUp</b><span><strong>Tatap muka.</strong> Ketemu langsung di Bandung</span></a></li>
-      <li class="l2"><a href="#maungoding"><b>MauNgoding</b><span><strong>Kelas.</strong> Koding dasar untuk pemula</span></a></li>
-      <li class="l2"><a href="#ngulik-porto"><b>Ngulik Porto</b><span><strong>Kelas.</strong> Pulang bawa portofolio</span></a></li>
-      <li class="l3"><a href="#maukerja"><b>MauKerja</b><span><strong>Segera hadir.</strong> Bedah portofolio dan CV, simulasi interview</span></a></li>
-    </ol>
-      <ul class="legend" aria-label="Keterangan garis">
-        <li class="l1"><i></i>Tahap Kenalan</li>
-        <li class="l2"><i></i>Tahap Ngulik</li>
-        <li class="l3"><i></i>Tahap Tampil (segera hadir)</li>
-      </ul>
-    </div>
-  </div>
+    <ul class="program-chips" aria-label="Sekilas program Maungulik">
+      <li><a href="#m-talk"><b>M-Talk</b><span>Online, belajar dari praktisi</span></a></li>
+      <li><a href="#maumeetup"><b>MauMeetUp</b><span>Tatap muka di Bandung</span></a></li>
+      <li><a href="#ngulik-porto"><b>Ngulik Porto</b><span>Kelas, pulang bawa portofolio</span></a></li>
+      <li><a href="#maungoding"><b>MauNgoding</b><span>Kelas dasar untuk pemula</span></a></li>
+      <li><a href="#maukerja"><b>MauKerja</b><span>Segera hadir</span></a></li>
+    </ul>
+  </div></div>
 </div>
 
 <div class="rest">
