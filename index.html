@@ -97,7 +97,11 @@ a:hover .ar{transform:translateX(4px)}
 .hero-map{overflow-x:clip}
 .map{position:relative;padding-top:.5rem}
 .bend{position:absolute;left:0;right:0;top:.5rem;bottom:0;pointer-events:none}
-.bend i{position:absolute;right:-100vw;bottom:0;border-top:var(--lw) solid;border-left:var(--lw) solid}
+".bend i{position:absolute;right:0;bottom:0;border-top:var(--lw) solid;border-left:var(--lw) solid}
+.bend i::after{content:"";position:absolute;right:-5px;top:calc(-1*var(--lw) - 1px);width:10px;height:10px;border-radius:50%}
+.bend i:nth-child(1)::after{background:var(--kuning)}
+.bend i:nth-child(2)::after{background:var(--langit)}
+.bend i:nth-child(3)::after{background:var(--oranye)}
 .bend i:nth-child(1){left:0;top:0;border-color:var(--kuning);border-top-left-radius:var(--bend)}
 .bend i:nth-child(2){left:var(--step);top:var(--step);border-color:var(--langit);border-top-left-radius:calc(var(--bend) - var(--step))}
 .bend i:nth-child(3){left:calc(var(--step)*2);top:calc(var(--step)*2);border-color:var(--oranye);border-style:dashed;border-right:0;border-bottom:0;border-top-left-radius:calc(var(--bend) - var(--step)*2)}
